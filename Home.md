@@ -1,0 +1,1 @@
+このプログラムを利用するにあたってはOSC_CAM_FOR_REAKTOR.exeと同じフォルダにOpenCVのopencv_world3412.dllが置いてある必要があります。
